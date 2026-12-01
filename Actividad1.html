@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Bryhan Eduardo Guzman Martinez">
+<meta name="description" content="Análisis grupal del ciberataque al Banco de Chile en 2018: cronología, caracterización técnica, impacto CIA, estimación económica y recomendaciones de ciberseguridad.">
+<title>Actividad 01 | Análisis de un ciberataque</title>
+<link rel="icon" href="logito.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Estilo.css">
+<link rel="stylesheet" href="Actividad1.css">
+</head>
+<body>
+<header class="navbar"><div class="nav-container">
+<a class="brand" href="index.html"><span class="brand-icon">BG</span><span class="brand-text"><strong>Bryhan Guzman</strong><small>Portafolio Digital</small></span></a>
+<nav class="nav-menu" aria-label="Navegación de la actividad">
+<a href="#resumen">Resumen</a><a href="#cronologia">Cronología</a><a href="#analisis">Análisis técnico</a><a href="#impacto">Impacto CIA</a><a href="#recomendaciones">Recomendaciones</a><a href="#reporte">PDF</a><a class="nav-contacto" href="index.html">Volver</a>
+</nav></div></header>
+<main>
+<section class="act1-hero" id="inicio"><div class="act1-wrap act1-hero-grid">
+<div>
+<span class="act1-eyebrow"><span class="act1-dot"></span> SEGURIDAD INFORMÁTICA · ACTIVIDAD 01</span>
+<p class="act1-kicker">ANÁLISIS GRUPAL DE UN CIBERATAQUE REAL</p>
+<h1>Cuando el ataque <span>es una distracción.</span></h1>
+<p class="act1-lead">Análisis del ciberataque contra el <strong>Banco de Chile en 2018</strong>, en el que un malware destructivo afectó la infraestructura tecnológica mientras se ejecutaban transferencias fraudulentas mediante el sistema internacional SWIFT.</p>
+<div class="act1-actions"><a class="act1-btn act1-primary" href="#resumen">Explorar análisis ↓</a><a class="act1-btn act1-outline" href="#reporte">Consultar reporte PDF</a></div>
+<div class="act1-meta"><div><small>Organización afectada</small><strong>Banco de Chile</strong></div><div><small>Año del incidente</small><strong>2018</strong></div><div><small>Grupo atribuido</small><strong>APT38</strong></div></div>
+</div>
+<aside class="act1-console" aria-label="Resumen ilustrativo del incidente"><div class="act1-console-top"><span class="act1-lights"><i></i><i></i><i></i></span><small>incident-summary.log</small></div><div class="act1-console-body">
+<p class="act1-muted"># Incidente financiero · 24/05/2018</p>
+<p><span class="act1-green">[ALERT]</span> Malware destructivo detectado</p>
+<p><span class="act1-cyan">[EVENT]</span> Actividad financiera anómala</p>
+<p><span class="act1-cyan">[SYSTEM]</span> Plataforma SWIFT comprometida</p>
+<p><span class="act1-cyan">[IMPACT]</span> ≈ US$10 millones sustraídos</p>
+<p><span class="act1-green">✓</span> Incidente analizado mediante modelo CIA</p>
+</div></aside>
+</div></section>
+
+<section class="act1-section" id="resumen"><div class="act1-wrap">
+<div class="act1-heading"><span>01 / CONTEXTO GENERAL</span><h2>Un incidente con dos frentes simultáneos.</h2><p>El 24 de mayo de 2018, el Banco de Chile sufrió un ataque que afectó miles de equipos de su red interna y que posteriormente se relacionó con un fraude financiero a través de SWIFT. Mientras un malware destructivo provocaba fallas en computadores y servidores, los atacantes realizaron transferencias fraudulentas hacia cuentas en el extranjero por aproximadamente US$10 millones.</p></div>
+<div class="act1-cards">
+<article class="act1-card"><span>01</span><h3>Sabotaje tecnológico</h3><p>El malware afectó equipos y sistemas, generando una contingencia que concentró inicialmente la atención del personal técnico.</p></article>
+<article class="act1-card"><span>02</span><h3>Fraude financiero</h3><p>En paralelo, se emitieron órdenes fraudulentas mediante SWIFT por un monto aproximado de US$10 millones.</p></article>
+<article class="act1-card"><span>03</span><h3>Atribución reportada</h3><p>Investigaciones posteriores relacionaron el incidente con operaciones atribuidas a APT38, grupo vinculado a campañas contra instituciones financieras.</p></article>
+</div>
+<div class="act1-note"><strong>Contexto y cautela:</strong> el informe señala que el momento exacto del acceso inicial y el mecanismo preciso utilizado para comprometer las operaciones SWIFT no fueron publicados. Por ello, algunas debilidades se presentan como posibles factores y no como una vulnerabilidad confirmada.</div>
+</div></section>
+
+<section class="act1-section act1-white" id="cronologia"><div class="act1-wrap">
+<div class="act1-heading"><span>02 / EVOLUCIÓN DEL INCIDENTE</span><h2>Cronología del ciberataque al Banco de Chile</h2><p>La secuencia resume las etapas descritas en el reporte, desde la preparación de la intrusión hasta las investigaciones posteriores y las lecciones para el sector financiero.</p></div>
+<div class="act1-timeline">
+<article class="act1-time"><div class="act1-time-date">ANTES DEL<br>24 MAY 2018</div><div class="act1-time-content"><h3>Intrusión y preparación</h3><p>Los atacantes habrían obtenido presencia en la infraestructura, realizado reconocimiento y accedido a sistemas relacionados con transferencias internacionales. El acceso inicial exacto no fue publicado.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">24 MAY<br>2018</div><div class="act1-time-content"><h3>Aparición del malware destructivo</h3><p>Numerosos equipos resultaron afectados. La contingencia tecnológica concentró inicialmente los esfuerzos en recuperar y contener los sistemas.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">24–25 MAY<br>2018</div><div class="act1-time-content"><h3>El malware como distracción</h3><p>Mientras el personal atendía el incidente informático, los atacantes ejecutaron el componente financiero de la operación.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">DURANTE<br>EL ATAQUE</div><div class="act1-time-content"><h3>Transferencias fraudulentas</h3><p>Se emitieron órdenes internacionales mediante SWIFT por aproximadamente US$10 millones, enviados según reportes a cuentas en el extranjero, particularmente en Hong Kong.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">FINALES MAYO –<br>INICIOS JUNIO</div><div class="act1-time-content"><h3>Investigación y recuperación</h3><p>El banco reconstruyó equipos afectados y comenzó a determinar que el malware destructivo podía formar parte de una operación de fraude más amplia.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">09 JUN<br>2018</div><div class="act1-time-content"><h3>Confirmación pública</h3><p>El Banco de Chile confirmó el robo aproximado de US$10 millones y explicó que el virus había funcionado como una distracción para realizar el fraude.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">13 JUN<br>2018</div><div class="act1-time-content"><h3>Respuesta del sector financiero</h3><p>Autoridades financieras y el Ministerio de Hacienda analizaron el incidente y buscaron asesoramiento especializado en ciberseguridad.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">03–04 OCT<br>2018</div><div class="act1-time-content"><h3>Vinculación con APT38</h3><p>Investigaciones de FireEye/Mandiant relacionaron el caso con operaciones financieras atribuidas a APT38.</p></div></article>
+<article class="act1-time"><div class="act1-time-date">2019 EN<br>ADELANTE</div><div class="act1-time-content"><h3>Lecciones para el sector</h3><p>El incidente se convirtió en referencia para fortalecer la gestión del riesgo, la protección de infraestructura crítica y la preparación ante incidentes.</p></div></article>
+</div></div></section>
+
+<section class="act1-section" id="analisis"><div class="act1-wrap">
+<div class="act1-heading"><span>03 / CARACTERIZACIÓN TÉCNICA</span><h2>Una operación compuesta por varias fases.</h2><p>El reporte caracteriza el incidente como un robo cibernético financiero acompañado de sabotaje mediante malware destructivo. Los elementos siguientes reflejan la información presentada en el documento.</p></div>
+<div class="act1-tech-grid">
+<article class="act1-tech"><small>TIPO DE ATAQUE</small><h3>Fraude financiero y sabotaje</h3><p>Fraude en transacciones SWIFT, seguido o acompañado por malware destructivo (wipers) para entorpecer la operación y la investigación.</p></article>
+<article class="act1-tech"><small>ACTOR ATRIBUIDO</small><h3>APT38</h3><p>El reporte relaciona el ataque con APT38 y menciona su asociación con operaciones financieras atribuidas a Corea del Norte.</p></article>
+<article class="act1-tech"><small>VECTORES DE ENTRADA</small><h3>Múltiples vías posibles</h3><p>Se mencionan sitios web comprometidos (watering holes), servidores Linux vulnerables y campañas de spear-phishing.</p></article>
+<article class="act1-tech"><small>VULNERABILIDADES MENCIONADAS</small><h3>Apache Struts2 y CVE</h3><p>El documento menciona Apache Struts2 y las referencias CVE-2016-4119, CVE-2016-1019 y CVE-2015-8651 en relación con herramientas atribuidas al grupo. No presenta evidencia pública que confirme que cada una fuera explotada en este incidente concreto.</p></article>
+<article class="act1-tech"><small>ETAPAS DEL ATAQUE</small><h3>Seis fases</h3><p>Recopilación de información, compromiso inicial, reconocimiento interno, pivote a servidores SWIFT, transferencia de fondos y destrucción de evidencia.</p></article>
+<article class="act1-tech"><small>SISTEMAS AFECTADOS</small><h3>Infraestructura financiera</h3><p>Se mencionan servidores SWIFT Alliance, estaciones de trabajo SWIFT, bases de datos Oracle SQL, servidores Linux y la red interna.</p></article>
+</div>
+<div class="act1-facts"><div><strong>≈ 10,000</strong><span>computadoras y servidores señalados en el reporte como afectados en un incidente de este tipo.</span></div><div><strong>155 días</strong><span>promedio de permanencia atribuido al grupo en redes comprometidas, según el documento.</span></div><div><strong>678 días</strong><span>máximo registrado de permanencia mencionado en la caracterización.</span></div></div>
+<div class="act1-note"><strong>Nota de precisión:</strong> la cronología del informe aclara que no se hizo pública una CVE concreta para el acceso inicial al Banco de Chile. Las referencias técnicas de esta sección se presentan como caracterización incluida en el reporte, no como confirmación independiente de explotación durante este incidente.</div>
+</div></section>
+
+<section class="act1-section act1-white" id="impacto"><div class="act1-wrap">
+<div class="act1-heading"><span>04 / MODELO CIA</span><h2>Confidencialidad, integridad y disponibilidad.</h2><p>El modelo CIA permite organizar las consecuencias del incidente en tres principios fundamentales de la seguridad de la información.</p></div>
+<div class="act1-cia-grid">
+<article class="act1-cia"><div class="act1-cia-letter">C</div><span>CONFIDENCIALIDAD</span><h3>Acceso no autorizado</h3><p>El reporte describe el compromiso de credenciales operativas y el acceso a sistemas internos y a información de la infraestructura relacionada con SWIFT.</p><small>Impacto: exposición de credenciales y datos internos.</small></article>
+<article class="act1-cia"><div class="act1-cia-letter">I</div><span>INTEGRIDAD</span><h3>Alteración de sistemas y pagos</h3><p>Se describe la alteración destructiva de equipos y del proceso de arranque, además de la ejecución de operaciones financieras fraudulentas.</p><small>Impacto: modificación no autorizada y corrupción de información.</small></article>
+<article class="act1-cia"><div class="act1-cia-letter">A</div><span>DISPONIBILIDAD</span><h3>Interrupción operativa</h3><p>El reporte señala la desconexión de más de 9,000 computadoras y cientos de servidores, con interrupciones de atención en sucursales.</p><small>Impacto: indisponibilidad de equipos y servicios.</small></article>
+</div>
+</div></section>
+
+<section class="act1-section" id="economia"><div class="act1-wrap">
+<div class="act1-heading"><span>05 / IMPACTO ECONÓMICO</span><h2>Estimación del costo total del incidente.</h2><p>El informe utiliza el marco de estimación de ciberpérdidas de Adrian Mizzi y convierte los valores a pesos mexicanos con el tipo de cambio de $19.5664 MXN por dólar, indicado para el 24 de mayo de 2018.</p></div>
+<div class="act1-economic-total"><small>COSTO TOTAL ESTIMADO EN EL REPORTE</small><strong>$356,108,480 <em>MXN</em></strong><p>Estimación consolidada de pérdidas operativas, daños reputacionales, costos técnicos y costos legales/regulatorios.</p></div>
+<div class="act1-table-wrap"><table class="act1-table"><thead><tr><th>Tipo de costo</th><th>Descripción resumida</th><th>Estimación (MXN)</th></tr></thead><tbody>
+<tr><td><strong>Pérdidas operativas</strong></td><td>Fondos sustraídos vía SWIFT e inactividad comercial de 385 sucursales durante tres días.</td><td>$225,013,600</td></tr>
+<tr><td><strong>Daños reputacionales</strong></td><td>Comunicación de crisis, mitigación de pérdida de clientes corporativos y retención patrimonial.</td><td>$39,132,800</td></tr>
+<tr><td><strong>Costos técnicos</strong></td><td>Servicios forenses, reemplazo de discos duros y reconstrucción del entorno SWIFT.</td><td>$68,482,400</td></tr>
+<tr><td><strong>Costos legales / regulatorios</strong></td><td>Auditorías regulatorias, sanciones y honorarios jurídicos.</td><td>$23,479,680</td></tr>
+<tr><td><strong>Rescate o extorsión</strong></td><td>El informe indica que no aplicó pago de rescate, al describir el malware como wiper destructivo.</td><td>$0</td></tr>
+<tr class="act1-total-row"><td colspan="2">TOTAL ESTIMADO</td><td>$356,108,480 MXN</td></tr>
+</tbody></table></div>
+<div class="act1-note"><strong>Comparativa presentada en el informe:</strong> el presupuesto anual estimado de ciberseguridad para una institución bancaria de nivel 1 en América Latina se sitúa entre US$15 y US$25 millones. El reporte calcula que el costo del incidente representaría entre el 72.8% y el 121.3% de ese presupuesto anual.</div>
+</div></section>
+
+<section class="act1-section act1-white" id="recomendaciones"><div class="act1-wrap">
+<div class="act1-heading"><span>06 / LECCIONES Y RECOMENDACIONES</span><h2>La defensa debe seguir funcionando durante la crisis.</h2><p>El caso muestra la importancia de mantener la supervisión de los sistemas financieros críticos incluso cuando otro incidente tecnológico concentra los esfuerzos de respuesta.</p></div>
+<div class="act1-recommend-grid">
+<article class="act1-recommend"><span>01</span><h3>Segmentación y Zero Trust</h3><p>Separar estrictamente los sistemas SWIFT y el core bancario de la red corporativa, aplicando controles de acceso, MFA y servidores intermediarios seguros.</p></article>
+<article class="act1-recommend"><span>02</span><h3>Monitoreo continuo</h3><p>Implementar EDR/XDR, SIEM y un SOC con vigilancia 24/7 para correlacionar eventos y detectar comportamientos anómalos.</p></article>
+<article class="act1-recommend"><span>03</span><h3>Respuesta ante ataques combinados</h3><p>Establecer playbooks que mantengan la supervisión de los sistemas financieros durante incidentes masivos o ataques de distracción.</p></article>
+<article class="act1-recommend"><span>04</span><h3>Resiliencia operativa</h3><p>Mantener respaldos desconectados, probar planes de recuperación y realizar simulaciones y ejercicios de Red Team.</p></article>
+<article class="act1-recommend"><span>05</span><h3>Cumplimiento normativo</h3><p>Alinear los controles con disposiciones de Banxico y CNBV, así como con marcos internacionales como ISO/IEC 27001 y NIST CSF.</p></article>
+<article class="act1-recommend"><span>06</span><h3>Cooperación sectorial</h3><p>Compartir indicadores de compromiso e inteligencia de amenazas entre bancos, CSIRT, CERT y organismos financieros regionales.</p></article>
+</div>
+<div class="act1-conclusion"><span>CONCLUSIÓN</span><h3>La ciberseguridad es parte de la continuidad del negocio.</h3><p>El ataque al Banco de Chile demuestra que un incidente aparentemente enfocado en paralizar sistemas puede ocultar un objetivo financiero de mayor alcance. La combinación de segmentación, monitoreo continuo, detección avanzada, cooperación y procedimientos de respuesta permite reducir el riesgo y mejorar la capacidad de recuperación de las instituciones financieras.</p></div>
+</div></section>
+
+<section class="act1-section" id="equipo"><div class="act1-wrap">
+<div class="act1-heading"><span>07 / INTEGRANTES</span><h2>Equipo de trabajo</h2><p>Actividad grupal elaborada para la asignatura CNO IV Programación WAP.</p></div>
+<div class="act1-team"><span>Luis Emmanuel Aronia Silva <b>182979</b></span><span>Erik Del Angel Arriaga Torres <b>181653</b></span><span>Lizbeth Guerrero Hurtado <b>172068</b></span><span>Guzmán Martínez Bryhan Eduardo <b>178508</b></span><span>Lopez Alcocer Monica Isabel <b>179827</b></span><span>Bruno Axel Puente Luna <b>177876</b></span><span>Magdalena Yesenia Tristán Rivera <b>174702</b></span></div>
+<p class="act1-teacher">Docente: <strong>Servando López Contreras</strong> · Universidad Politécnica de San Luis Potosí</p>
+</div></section>
+
+<section class="act1-section act1-white" id="fuentes"><div class="act1-wrap">
+<div class="act1-heading"><span>08 / FUENTES CONSULTADAS</span><h2>Referencias del informe</h2><p>Selección de las fuentes citadas en el documento original. Para consultar la bibliografía completa, revisa el PDF.</p></div>
+<ul class="act1-sources">
+<li>FireEye. (2018). <em>APT38: Un-usual suspects: Special report on North Korean financial cyber crime group.</em> Mandiant Threat Intelligence.</li>
+<li>MITRE. (s. f.). <em>APT38 (G0082).</em> MITRE ATT&amp;CK.</li>
+<li>Banco de Chile loses $10 million in SWIFT-related attack. (s. f.). <em>BankInfoSecurity.</em></li>
+<li>BioBioChile. (2018, 9 de junio). <em>Robaron US$10 millones en ataque informático al Banco de Chile: Virus fue un distractor.</em></li>
+<li>Cimpanu, C. (2018, 11 de junio). <em>Hackers crashed a bank’s computers while attempting a SWIFT hack.</em> BleepingComputer.</li>
+<li>Comisión para el Mercado Financiero. (2018). <em>Informe y procedimiento sancionatorio por incidente operativo en Banco de Chile.</em></li>
+<li>Fondo Monetario Internacional. (2024). <em>Cyber risk and financial stability.</em> IMF Working Paper No. 2024/042.</li>
+</ul>
+</div></section>
+
+<section class="act1-report act1-section" id="reporte"><div class="act1-wrap">
+<div class="act1-heading"><span>09 / DOCUMENTACIÓN</span><h2>Reporte completo de la actividad.</h2><p>Consulta el documento original de 12 páginas con la cronología, tablas de caracterización, evaluación CIA, estimación económica y fuentes consultadas.</p></div>
+<div class="act1-report-grid"><div class="act1-report-info"><div class="act1-pdf-symbol">PDF</div><h3>Act1 – Análisis de ciberataque</h3><p>Documento grupal · CNO IV Programación WAP · Banco de Chile (2018).</p><small>Archivo: Equipo2-act01.pdf</small><div class="act1-actions"><a class="act1-btn act1-primary" href="Equipo2-act01.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF ↗</a><a class="act1-btn act1-light" href="Equipo2-act01.pdf" download>Descargar PDF ↓</a></div></div>
+<div class="act1-preview"><div class="act1-preview-bar"><span>VISTA PREVIA DEL DOCUMENTO</span><span>12 páginas</span></div><iframe src="Equipo2-act01.pdf" title="Reporte PDF de la Actividad 01"></iframe></div></div>
+</div></section>
+<section class="act1-ending"><div class="act1-wrap act1-ending-grid"><div><span>ACTIVIDAD 01 · ANÁLISIS DE CIBERATAQUE</span><h2>Comprender el ataque es el primer paso para prevenirlo.</h2><p>El caso del Banco de Chile permite reconocer cómo las amenazas técnicas, financieras y organizacionales pueden combinarse para afectar la seguridad y continuidad de una institución.</p><a class="act1-btn act1-outline" href="#inicio">Volver al inicio ↑</a></div><strong>01<small>ACTIVIDAD</small></strong></div></section>
+</main>
+<footer class="act1-footer"><div class="act1-wrap"><span>© 2026 Bryhan Eduardo Guzman Martinez</span><span>Seguridad Informática · Actividad 01</span><a href="index.html">Volver al portafolio ↑</a></div></footer>
+</body></html>
