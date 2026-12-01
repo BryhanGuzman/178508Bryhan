@@ -14,3 +14,17 @@
   user-select:none;
 }
 .ip-link-disabled:hover{ text-decoration:none; }
+
+/* Pendientes: etiqueta informativa, sin enlace ni botón */
+.ip-status-pending {
+  display: inline-block;
+  padding: 7px 10px;
+  border: 1px solid #d9dee7;
+  border-radius: 7px;
+  color: #7b8494;
+  background: #eef0f3;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: default;
+  user-select: none;
+}
